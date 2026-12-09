@@ -1,6 +1,6 @@
 cask "advaita-granthaah" do
-  version "1.0.36"
-  sha256 "aa41ebfbc7517d2602fffdc8d8732f272bed2d8b6f06e072c9aa9ad32a166952"
+  version "1.0.37"
+  sha256 "d524c4e780378c8ae5c5a47dfbe1058162ac0258f314051b82a38344a1be74fa"
 
   url "https://github.com/GranthaSangraha/Advaita-GranthaaH/releases/download/v#{version}/Advaita.GranthaaH_#{version}_universal.dmg"
   name "Advaita GranthaaH"
